@@ -1,118 +1,118 @@
 {
- "schema": 1,
- "tag": "mods-1.0",
- "updated": "2026-12-13",
- "repo": "gixayoju16-rgb/toolbox-mods",
- "mods": [
-  {
-   "id": "adb",
-   "file": "adb.zip",
-   "size": 65125,
-   "sha256": "06df3234746604df5dacc645d9f61cc082720355c3305cab8d26f9b7e3fbe488",
-   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/adb.zip",
-   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/adb.zip",
-   "name": "ADB工作台",
-   "version": "1.2"
-  },
-  {
-   "id": "clean",
-   "file": "clean.zip",
-   "size": 48097,
-   "sha256": "19118638f8f6009bbd28e0feea4c45c282d75279d9e157088957e59429b23a57",
-   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/clean.zip",
-   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/clean.zip",
-   "name": "清理",
-   "version": "1.1"
-  },
-  {
-   "id": "download",
-   "file": "download.zip",
-   "size": 49518,
-   "sha256": "df6e7bf1a7ec23d4c158cd26de4400ae875bfa4fb7fcaecd3a162c7c6bccf735",
-   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/download.zip",
-   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/download.zip",
-   "name": "下载",
-   "version": "2.1"
-  },
-  {
-   "id": "fmhy",
-   "file": "fmhy.zip",
-   "size": 60312,
-   "sha256": "ac80dfc749fe3dfb5bb1c33ac414bd85de3225f9e35e4fdbce63b4ddfb6dd4c2",
-   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/fmhy.zip",
-   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/fmhy.zip",
-   "name": "资源库",
-   "version": "1.2"
-  },
-  {
-   "id": "music",
-   "file": "music.zip",
-   "size": 38473,
-   "sha256": "7e7016e174ba0ab138a2adbed9c2390c2c1d8300167ee8f5eb43f7ad13079c4c",
-   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/music.zip",
-   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/music.zip",
-   "name": "音乐",
-   "version": "1.1"
-  },
-  {
-   "id": "net",
-   "file": "net.zip",
-   "size": 42783,
-   "sha256": "a93d9a016bd5f66a57af6c776d67d2a6752f5082896b8a8a9442c2dabca13f99",
-   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/net.zip",
-   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/net.zip",
-   "name": "网络体检",
-   "version": "1.1"
-  },
-  {
-   "id": "radar",
-   "file": "radar.zip",
-   "size": 45906,
-   "sha256": "ecb5e552f6ba2e88c12a47ded97a07a15088a55781892b33a31955bb93d69b7e",
-   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/radar.zip",
-   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/radar.zip",
-   "name": "资源雷达",
-   "version": "1.4"
-  },
-  {
-   "id": "sim",
-   "file": "sim.zip",
-   "size": 37003,
-   "sha256": "e36731e30e1299a0deba109c4848c50ab3dbd3e6f642be7ca8c6c79b981e974e",
-   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/sim.zip",
-   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/sim.zip",
-   "name": "SIM国家码",
-   "version": "1.2"
-  },
-  {
-   "id": "torch",
-   "file": "torch.zip",
-   "size": 35511,
-   "sha256": "3d510a4ea8dd24867bae20ab6ef10060ae7fcdca5adbe58d598d8f1fdf73c55a",
-   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/torch.zip",
-   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/torch.zip",
-   "name": "手电筒",
-   "version": "1.1"
-  },
-  {
-   "id": "user",
-   "file": "user.zip",
-   "size": 57095,
-   "sha256": "6ccedc5f483b76653e14d029e73a40d4fb229023f1320d503f086831a2c051b3",
-   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/user.zip",
-   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/user.zip",
-   "name": "查账号",
-   "version": "2.2"
-  },
-  {
-   "id": "web",
-   "file": "web.zip",
-   "size": 31276,
-   "sha256": "f1086f41b17b887f49726cfaba68072239f549956445f96cb2b6c8f1832b57f0",
-   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/web.zip",
-   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/web.zip",
-   "name": "在线听",
-   "version": "1.0"
-  }
- ]
+  "schema": 1,
+  "tag": "mods-1.0",
+  "updated": "2026-12-13",
+  "repo": "gixayoju16-rgb/toolbox-mods",
+  "mods": [
+    {
+      "id": "adb",
+      "file": "adb.zip",
+      "size": 65125,
+      "sha256": "8e44c96ed61b557900e2f17c2fc6403d29129a3c43d3ca502585ef525c1c323b",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/adb.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/adb.zip",
+      "name": "ADB工作台",
+      "version": "1.2"
+    },
+    {
+      "id": "clean",
+      "file": "clean.zip",
+      "size": 48097,
+      "sha256": "918524d6c4c99cac7d2e1a42f9716699ed234027a2281b88d4307dfdb1a1fd54",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/clean.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/clean.zip",
+      "name": "清理",
+      "version": "1.1"
+    },
+    {
+      "id": "download",
+      "file": "download.zip",
+      "size": 54995,
+      "sha256": "918300a5e6434e0be608e700306b3c3f80be6b17c46d3501372a9afa5fe269a7",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/download.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/download.zip",
+      "name": "下载",
+      "version": "2.2"
+    },
+    {
+      "id": "fmhy",
+      "file": "fmhy.zip",
+      "size": 60312,
+      "sha256": "9cd75f7d8f385ed60a2bdc9e3493fbf3d1438f47e5b538454f4d984725ae25e0",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/fmhy.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/fmhy.zip",
+      "name": "资源库",
+      "version": "1.2"
+    },
+    {
+      "id": "music",
+      "file": "music.zip",
+      "size": 38473,
+      "sha256": "11430eece52441729972c71a14eac7ae0a9230e0f4d5de5f19ec62e9a7b5183d",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/music.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/music.zip",
+      "name": "音乐",
+      "version": "1.1"
+    },
+    {
+      "id": "net",
+      "file": "net.zip",
+      "size": 42783,
+      "sha256": "8ae52cacbc18b86587f050f1f2bb5e27ff154dbaf04aafdfd4c0de244f212aee",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/net.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/net.zip",
+      "name": "网络体检",
+      "version": "1.1"
+    },
+    {
+      "id": "radar",
+      "file": "radar.zip",
+      "size": 45906,
+      "sha256": "77a41db205c3ab3f136bfb6701493b6bc37276ab702de6a2bee19bce556a0c67",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/radar.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/radar.zip",
+      "name": "资源雷达",
+      "version": "1.4"
+    },
+    {
+      "id": "sim",
+      "file": "sim.zip",
+      "size": 37003,
+      "sha256": "6a80edb22b49a3f86f948f0b76dc2da60ab6d8cad4577fb01586671c4a5f28e7",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/sim.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/sim.zip",
+      "name": "SIM国家码",
+      "version": "1.2"
+    },
+    {
+      "id": "torch",
+      "file": "torch.zip",
+      "size": 35511,
+      "sha256": "e1e353e51b013ccfd15944d79c3f307cd4bfaa71d13a85d2e165460f239778f4",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/torch.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/torch.zip",
+      "name": "手电筒",
+      "version": "1.1"
+    },
+    {
+      "id": "user",
+      "file": "user.zip",
+      "size": 57095,
+      "sha256": "5a968530b4539a9a85465c5338154104c668cbebcc9c4069ec751539fbf212f5",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/user.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/user.zip",
+      "name": "查账号",
+      "version": "2.2"
+    },
+    {
+      "id": "web",
+      "file": "web.zip",
+      "size": 31276,
+      "sha256": "12bffddf404e8692f960b82ad360a76ac79bdd6572a8c87b107a75343b9119dc",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/web.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/web.zip",
+      "name": "在线听",
+      "version": "1.0"
+    }
+  ]
 }
