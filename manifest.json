@@ -29,13 +29,13 @@
     {
       "id": "download",
       "file": "download.zip",
-      "size": 84242,
-      "sha256": "7e2adf155a3bffcfca15be622ec6a0dd2ff277d6f763ad9e94b8bfc202982323",
+      "size": 84916,
+      "sha256": "d3027eaea5d5007eb187beef86108e61a88c4f92fbbb978f354c5a93e8eafdbe",
       "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/download.zip",
       "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/download.zip",
-      "cdn": "https://aka.doubaocdn.com/s/hOUd6fhX1m",
+      "cdn": "https://aka.doubaocdn.com/s/VgbreU5ycw",
       "name": "下载",
-      "version": "2.6"
+      "version": "2.7"
     },
     {
       "id": "fmhy",
@@ -110,7 +110,7 @@
       "sha256": "49dd66f7c528292f57ff7e134880e899f656246f9a1f7b5e171159c72ee206f1",
       "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/radar.zip",
       "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/radar.zip",
-      "cdn": "https://aka.doubaocdn.com/s/JhzH7M2DpK",
+      "cdn": "https://aka.doubaocdn.com/s/pq0MPfhanl",
       "name": "资源雷达",
       "version": "1.4"
     },
@@ -143,7 +143,7 @@
       "sha256": "67ceef0a5daafed52c9792e77cec1858ed8e753d5abc25379dd3fe65021c770b",
       "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/sim.zip",
       "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/sim.zip",
-      "cdn": "https://aka.doubaocdn.com/s/6w59UAU9j3",
+      "cdn": "https://aka.doubaocdn.com/s/EwX6jAfue1",
       "name": "SIM国家码",
       "version": "1.2"
     },
@@ -172,13 +172,13 @@
     {
       "id": "turn",
       "file": "turn.zip",
-      "size": 71936,
-      "sha256": "0fcef698115a78d86323e8365d2a36fb8cc2a549070bf41703b9499b7b70a404",
+      "size": 79272,
+      "sha256": "4c6907f521f6b521e77fab6518c0cb97754ff65791ed9fba406a3fe710c5e7c9",
       "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/turn.zip",
       "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/turn.zip",
-      "cdn": "https://aka.doubaocdn.com/s/raVnoaL7UR",
+      "cdn": "https://aka.doubaocdn.com/s/GxosI0yRu7",
       "name": "转存",
-      "version": "1.0"
+      "version": "1.1"
     },
     {
       "id": "user",
