@@ -73,13 +73,13 @@
     {
       "id": "mc",
       "file": "mc.zip",
-      "size": 31873,
-      "sha256": "36b6bf3b565dec1b5d53f5a5a735fce7c3898e8ce2a37ad548e20af371ef48a9",
+      "size": 32153,
+      "sha256": "cbc763b9b3c435d2bc9bc04001d7135dbc3b35c3ab4bfa8b3ece5caf937a197c",
       "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/mc.zip",
       "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/mc.zip",
-      "cdn": "https://aka.doubaocdn.com/s/UrducHtgLT",
+      "cdn": "https://aka.doubaocdn.com/s/SJCDd3g2Vy",
       "name": "开服",
-      "version": "1.0"
+      "version": "1.1"
     },
     {
       "id": "music",
@@ -150,13 +150,13 @@
     {
       "id": "srv",
       "file": "srv.zip",
-      "size": 23256,
-      "sha256": "7d319637b0f7e5ea59c89a5cc1e022f6dc9ecc872245d6d2da97f23373e33427",
+      "size": 23368,
+      "sha256": "14cb555f5a5e3b21223876d5bfc0b03b9a78457f068695cbf7d7c126c3245a6c",
       "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/srv.zip",
       "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/srv.zip",
-      "cdn": "https://aka.doubaocdn.com/s/VxU5UikPUF",
+      "cdn": "https://aka.doubaocdn.com/s/APbzeVoe6M",
       "name": "服务器",
-      "version": "1.0"
+      "version": "1.1"
     },
     {
       "id": "torch",
