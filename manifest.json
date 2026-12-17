@@ -29,13 +29,13 @@
   {
    "id": "download",
    "file": "download.zip",
-   "size": 65501,
-   "sha256": "1fd651b0aad0b3a2169d4a0bafff969cf5df8dd7c621a7d269710b7d07bf4028",
+   "size": 69029,
+   "sha256": "4707d9902f84ec155b42d6f92b3ea546b3357d9ec23b14918e6d810e0c07ef8d",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/download.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/download.zip",
-   "cdn": "https://aka.doubaocdn.com/s/xVDRP8gIuu",
+   "cdn": "https://aka.doubaocdn.com/s/nYukUGj2nw",
    "name": "下载",
-   "version": "2.3"
+   "version": "2.4"
   },
   {
    "id": "fmhy",
@@ -84,13 +84,13 @@
   {
    "id": "reader",
    "file": "reader.zip",
-   "size": 57978,
-   "sha256": "f206df26aecedf8a9f99f96f381437962b2f70ebdf1a8788fce8dbd23c02ccec",
+   "size": 62848,
+   "sha256": "83822089127ca7fccc131afde8cae3d248a353ef3e82a58c7aabc76d669aa46c",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/reader.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/reader.zip",
-   "cdn": "https://aka.doubaocdn.com/s/QpLptQ9HU9",
+   "cdn": "https://aka.doubaocdn.com/s/9sMOdyYKU0",
    "name": "阅读",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
    "id": "sim",
