@@ -115,6 +115,17 @@
       "version": "1.2"
     },
     {
+      "id": "rfb",
+      "file": "rfb.zip",
+      "size": 27697,
+      "sha256": "1f1fc0e6a053a6374988d1f8358b277f61085abb6b98dcc8431e592de60457a8",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/rfb.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/rfb.zip",
+      "cdn": "https://aka.doubaocdn.com/s/Z97YpjM4cb",
+      "name": "远控",
+      "version": "1.0"
+    },
+    {
       "id": "sim",
       "file": "sim.zip",
       "size": 36899,
