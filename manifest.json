@@ -135,6 +135,17 @@
    "cdn": "https://aka.doubaocdn.com/s/YGZV9nwlhA",
    "name": "在线听",
    "version": "1.0"
+  },
+  {
+   "id": "ghcn",
+   "file": "ghcn.zip",
+   "size": 1357023,
+   "sha256": "e30add309cb40459d9378ba977a5550269f8ca61d0aa7b33241e001a78a7e68e",
+   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/ghcn.zip",
+   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/ghcn.zip",
+   "cdn": "https://aka.doubaocdn.com/s/OyCAd64ySG",
+   "name": "GitHub中文",
+   "version": "1.0"
   }
  ]
 }
