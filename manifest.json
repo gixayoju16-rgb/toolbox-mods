@@ -62,13 +62,13 @@
   {
    "id": "net",
    "file": "net.zip",
-   "size": 42633,
-   "sha256": "4071b8dbeee47e080b6de1051f3f92d8943e0929c0ed345a353aead6cbad5126",
+   "size": 46983,
+   "sha256": "b0ec81e0f26ec84722ad6ddc1ad61e98a878507435708030bfb236caf9cc85e2",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/net.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/net.zip",
-   "cdn": "https://aka.doubaocdn.com/s/zZgVF2v9wR",
+   "cdn": "https://aka.doubaocdn.com/s/XdRw4K3JUx",
    "name": "网络体检",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
    "id": "radar",
