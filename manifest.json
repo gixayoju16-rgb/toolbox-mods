@@ -115,6 +115,17 @@
       "version": "1.2"
     },
     {
+      "id": "srv",
+      "file": "srv.zip",
+      "size": 23256,
+      "sha256": "7d319637b0f7e5ea59c89a5cc1e022f6dc9ecc872245d6d2da97f23373e33427",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/srv.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/srv.zip",
+      "cdn": "https://aka.doubaocdn.com/s/VxU5UikPUF",
+      "name": "服务器",
+      "version": "1.0"
+    },
+    {
       "id": "torch",
       "file": "torch.zip",
       "size": 35407,
