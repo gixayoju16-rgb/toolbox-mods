@@ -29,13 +29,13 @@
   {
    "id": "download",
    "file": "download.zip",
-   "size": 69029,
-   "sha256": "4707d9902f84ec155b42d6f92b3ea546b3357d9ec23b14918e6d810e0c07ef8d",
+   "size": 71336,
+   "sha256": "de0c3eed5fa41e2c6a219261ca2bb6952759051c7f9cea3fefb6ef469e15e057",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/download.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/download.zip",
-   "cdn": "https://aka.doubaocdn.com/s/nYukUGj2nw",
+   "cdn": "https://aka.doubaocdn.com/s/hOUd6fhX1m",
    "name": "下载",
-   "version": "2.4"
+   "version": "2.5"
   },
   {
    "id": "fmhy",
