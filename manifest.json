@@ -60,6 +60,17 @@
       "version": "1.0"
     },
     {
+      "id": "llm",
+      "file": "llm.zip",
+      "size": 9312841,
+      "sha256": "25019cbadf9c9e85e1c57a4504658d5edaa51c54b30bf99b96310ad8a3c88e70",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/llm.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/llm.zip",
+      "cdn": "https://aka.doubaocdn.com/s/FoixCUBS19",
+      "name": "本地模型",
+      "version": "1.0"
+    },
+    {
       "id": "mc",
       "file": "mc.zip",
       "size": 31873,
