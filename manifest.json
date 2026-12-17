@@ -60,6 +60,17 @@
       "version": "1.0"
     },
     {
+      "id": "mc",
+      "file": "mc.zip",
+      "size": 31873,
+      "sha256": "36b6bf3b565dec1b5d53f5a5a735fce7c3898e8ce2a37ad548e20af371ef48a9",
+      "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/mc.zip",
+      "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/mc.zip",
+      "cdn": "https://aka.doubaocdn.com/s/UrducHtgLT",
+      "name": "开服",
+      "version": "1.0"
+    },
+    {
       "id": "music",
       "file": "music.zip",
       "size": 46824,
