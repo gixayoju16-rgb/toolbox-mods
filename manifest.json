@@ -29,13 +29,13 @@
   {
    "id": "download",
    "file": "download.zip",
-   "size": 91635,
-   "sha256": "a88c5ac80197ac75564de95b3c2d7643b2a61cbb064fb09d3e2d09d6854ea775",
+   "size": 102200,
+   "sha256": "06a7cf46165c531ad3057dbf0ea632faa2a1b16fd2098676fa1d2ca5070ac0ed",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/download.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/download.zip",
-   "cdn": "https://aka.doubaocdn.com/s/bbCja8weoP",
+   "cdn": "https://aka.doubaocdn.com/s/VM0XCwtVfQ",
    "name": "下载",
-   "version": "3.0"
+   "version": "3.1"
   },
   {
    "id": "music",
