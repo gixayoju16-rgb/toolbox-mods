@@ -1,0 +1,147 @@
+{
+ "version": 1,
+ "updated": "2026-12-18",
+ "note": "站点规则表：换域名只改这里，模块不用重装",
+ "groups": {
+  "tv": [
+   {
+    "n": "哔哩哔哩",
+    "u": "https://www.bilibili.com/",
+    "s": "https://search.bilibili.com/all?keyword=%s",
+    "c": "大陆"
+   },
+   {
+    "n": "B站番剧",
+    "u": "https://www.bilibili.com/anime/",
+    "s": "https://search.bilibili.com/bangumi?keyword=%s",
+    "c": "动漫"
+   },
+   {
+    "n": "腾讯视频",
+    "u": "https://v.qq.com/",
+    "s": "https://v.qq.com/x/search/?q=%s",
+    "c": "大陆"
+   },
+   {
+    "n": "爱奇艺",
+    "u": "https://www.iqiyi.com/",
+    "s": "https://so.iqiyi.com/so/q_%s",
+    "c": "大陆"
+   },
+   {
+    "n": "优酷",
+    "u": "https://www.youku.com/",
+    "s": "https://so.youku.com/search_video/q_%s",
+    "c": "大陆"
+   },
+   {
+    "n": "芒果TV",
+    "u": "https://www.mgtv.com/",
+    "s": "https://so.mgtv.com/so?k=%s",
+    "c": "大陆"
+   },
+   {
+    "n": "央视频",
+    "u": "https://www.yangshipin.cn/",
+    "s": "https://search.cctv.com/search.php?qtext=%s",
+    "c": "大陆"
+   },
+   {
+    "n": "西瓜视频",
+    "u": "https://www.ixigua.com/",
+    "s": "https://www.ixigua.com/search/%s",
+    "c": "大陆"
+   },
+   {
+    "n": "咪咕视频",
+    "u": "https://www.miguvideo.com/",
+    "s": null,
+    "c": "大陆"
+   },
+   {
+    "n": "搜狐视频",
+    "u": "https://tv.sohu.com/",
+    "s": "https://so.tv.sohu.com/mts?wd=%s",
+    "c": "大陆"
+   },
+   {
+    "n": "乐视视频",
+    "u": "https://www.le.com/",
+    "s": "https://so.le.com/s?wd=%s",
+    "c": "大陆"
+   },
+   {
+    "n": "AcFun",
+    "u": "https://www.acfun.cn/",
+    "s": "https://www.acfun.cn/search?keyword=%s",
+    "c": "动漫"
+   },
+   {
+    "n": "抖音网页版",
+    "u": "https://www.douyin.com/",
+    "s": "https://www.douyin.com/search/%s",
+    "c": "大陆"
+   },
+   {
+    "n": "B站番剧时间表",
+    "u": "https://www.bilibili.com/anime/timeline/",
+    "s": null,
+    "c": "动漫"
+   },
+   {
+    "n": "动画疯（台湾）",
+    "u": "https://ani.gamer.com.tw/",
+    "s": null,
+    "c": "动漫"
+   },
+   {
+    "n": "Internet Archive",
+    "u": "https://archive.org/details/movies",
+    "s": "https://archive.org/search?query=%s",
+    "c": "公版"
+   },
+   {
+    "n": "YouTube",
+    "u": "https://www.youtube.com/",
+    "s": "https://www.youtube.com/results?search_query=%s",
+    "c": "公版"
+   },
+   {
+    "n": "Vimeo",
+    "u": "https://vimeo.com/watch",
+    "s": "https://vimeo.com/search?q=%s",
+    "c": "公版"
+   },
+   {
+    "n": "CCTV 节目库",
+    "u": "https://tv.cctv.com/",
+    "s": null,
+    "c": "大陆"
+   },
+   {
+    "n": "豆瓣",
+    "u": "https://www.douban.com/",
+    "s": "https://www.douban.com/search?q=%s",
+    "c": "找片"
+   },
+   {
+    "n": "TMDB",
+    "u": "https://www.themoviedb.org/",
+    "s": "https://www.themoviedb.org/search?query=%s",
+    "c": "找片"
+   },
+   {
+    "n": "维基百科",
+    "u": "https://zh.wikipedia.org/",
+    "s": "https://zh.wikipedia.org/w/index.php?search=%s",
+    "c": "找片"
+   },
+   {
+    "n": "百度百科",
+    "u": "https://baike.baidu.com/",
+    "s": "https://baike.baidu.com/search/word?word=%s",
+    "c": "找片"
+   }
+  ]
+ }
+}
