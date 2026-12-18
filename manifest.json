@@ -205,13 +205,14 @@
   {
    "id": "tv",
    "file": "tv.zip",
-   "size": 39499,
-   "sha256": "b76db80767b56b03403675c1256009fafb76f7d653f455dc92ade2bbc026d677",
+   "size": 45642,
+   "sha256": "8e6aabcc093e6a40ec5b17dd0ffca6eb5c9a511f1b2ec2085fd46236e8b9860d",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/tv.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/tv.zip",
-   "cdn": "https://aka.doubaocdn.com/s/0byYJ9Ung9",
+   "cdn": "https://aka.doubaocdn.com/s/dw83Ggy4mZ",
    "name": "追剧",
-   "version": "1.1"
+   "version": "1.2"
   }
- ]
+ ],
+ "rules": "https://aka.doubaocdn.com/s/ENNKYzQA2z"
 }
