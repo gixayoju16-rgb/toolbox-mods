@@ -145,7 +145,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/ghcn.zip",
    "cdn": "https://aka.doubaocdn.com/s/OyCAd64ySG",
    "name": "GitHub中文",
-   "version": "1.0"
+   "version": "1.0",
+   "desc": "给 GitHub 网页加汉化、下载加速和界面净化"
   },
   {
    "id": "turn",
@@ -156,7 +157,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/turn.zip",
    "cdn": "https://aka.doubaocdn.com/s/GxosI0yRu7",
    "name": "转存",
-   "version": "1.1"
+   "version": "1.1",
+   "desc": "把下载好的文件自动传到网盘，省一次手动上传"
   },
   {
    "id": "srv",
@@ -167,7 +169,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/srv.zip",
    "cdn": "https://aka.doubaocdn.com/s/APbzeVoe6M",
    "name": "服务器",
-   "version": "1.1"
+   "version": "1.1",
+   "desc": "把手机变成网站 / 文件服务器，同网段能访问"
   },
   {
    "id": "mc",
@@ -178,7 +181,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/mc.zip",
    "cdn": "https://aka.doubaocdn.com/s/SJCDd3g2Vy",
    "name": "开服",
-   "version": "1.1"
+   "version": "1.1",
+   "desc": "手机上开我的世界服务器，同一个 WiFi 朋友能进"
   },
   {
    "id": "rfb",
@@ -189,7 +193,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/rfb.zip",
    "cdn": "https://aka.doubaocdn.com/s/Z97YpjM4cb",
    "name": "远控",
-   "version": "1.0"
+   "version": "1.0",
+   "desc": "远程桌面连电脑，走 VNC，电脑端不用装客户端"
   },
   {
    "id": "llm",
@@ -200,7 +205,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/llm.zip",
    "cdn": "https://aka.doubaocdn.com/s/FoixCUBS19",
    "name": "本地模型",
-   "version": "1.0"
+   "version": "1.0",
+   "desc": "在本机跑小模型聊天，断网也能用"
   },
   {
    "id": "tv",
@@ -211,7 +217,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/tv.zip",
    "cdn": "https://aka.doubaocdn.com/s/dw83Ggy4mZ",
    "name": "追剧",
-   "version": "1.2"
+   "version": "1.2",
+   "desc": "追剧入口：按站点搜片，选中直接跳去播放"
   },
   {
    "id": "img",
@@ -222,7 +229,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/img.zip",
    "cdn": "https://aka.doubaocdn.com/s/fe7AFGb7sS",
    "name": "图像",
-   "version": "1.0"
+   "version": "1.0",
+   "desc": "图片压缩、裁剪、转格式、加水印，全在本地做"
   },
   {
    "id": "adskip",
@@ -233,7 +241,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/adskip.zip",
    "cdn": "https://aka.doubaocdn.com/s/kWLnLFtJOu",
    "name": "广告跳过",
-   "version": "1.0"
+   "version": "1.0",
+   "desc": "自动点掉 App 开屏广告的「跳过」，不用盯着屏幕"
   },
   {
    "id": "debloat",
@@ -244,7 +253,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/debloat.zip",
    "cdn": "https://aka.doubaocdn.com/s/CYyYBpzYv6",
    "name": "预装清理",
-   "version": "1.0"
+   "version": "1.0",
+   "desc": "列出厂商预装的推广和遥测组件，能禁用或卸载"
   }
  ],
  "rules": "https://aka.doubaocdn.com/s/V1hABFteSc"
