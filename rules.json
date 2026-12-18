@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2026-12-18",
  "note": "站点规则表：换域名只改这里，模块不用重装",
  "groups": {
@@ -141,6 +141,300 @@
     "u": "https://baike.baidu.com/",
     "s": "https://baike.baidu.com/search/word?word=%s",
     "c": "找片"
+   }
+  ],
+  "web": [
+   {
+    "n": "哔哩哔哩音乐",
+    "u": "https://www.bilibili.com/audio/home/?type=9",
+    "c": "大陆"
+   },
+   {
+    "n": "波点音乐",
+    "u": "https://bodian.kuwo.cn/",
+    "c": "大陆"
+   },
+   {
+    "n": "5SING",
+    "u": "https://5sing.kugou.com/index.html",
+    "c": "大陆"
+   },
+   {
+    "n": "酷狗音乐",
+    "u": "https://www.kugou.com/",
+    "c": "大陆",
+    "s": "https://www.kugou.com/yy/html/search.html#searchType=song&searchKeyWord=%s"
+   },
+   {
+    "n": "酷我音乐",
+    "u": "https://www.kuwo.cn/",
+    "c": "大陆",
+    "s": "https://www.kuwo.cn/search/list?key=%s"
+   },
+   {
+    "n": "咪咕音乐",
+    "u": "https://music.migu.cn/v5/#/musicLibrary",
+    "c": "大陆"
+   },
+   {
+    "n": "摩音符 MOOV",
+    "u": "https://moov.hk/",
+    "c": "大陆"
+   },
+   {
+    "n": "网易云音乐",
+    "u": "https://music.163.com/",
+    "c": "大陆",
+    "s": "https://music.163.com/#/search/m/?s=%s"
+   },
+   {
+    "n": "千千音乐",
+    "u": "http://music.taihe.com/",
+    "c": "大陆"
+   },
+   {
+    "n": "QQ 音乐",
+    "u": "https://y.qq.com/",
+    "c": "大陆",
+    "s": "https://y.qq.com/n/ryqq/search?w=%s"
+   },
+   {
+    "n": "汽水音乐",
+    "u": "https://www.douyin.com/qishui/",
+    "c": "大陆"
+   },
+   {
+    "n": "街声 StreetVoice",
+    "u": "https://www.streetvoice.cn/",
+    "c": "大陆"
+   },
+   {
+    "n": "Apple Music",
+    "u": "https://music.apple.com/cn/",
+    "c": "国际"
+   },
+   {
+    "n": "Audius",
+    "u": "https://audius.co/",
+    "c": "国际"
+   },
+   {
+    "n": "ccMixter",
+    "u": "https://ccmixter.org/",
+    "c": "国际"
+   },
+   {
+    "n": "Deezer",
+    "u": "https://www.deezer.com/us/",
+    "c": "国际"
+   },
+   {
+    "n": "Free Music Archive",
+    "u": "https://freemusicarchive.org/",
+    "c": "国际"
+   },
+   {
+    "n": "Jamendo",
+    "u": "https://www.jamendo.com/",
+    "c": "国际"
+   },
+   {
+    "n": "JOOX",
+    "u": "https://www.joox.com/intl",
+    "c": "国际"
+   },
+   {
+    "n": "JioSaavn",
+    "u": "https://www.jiosaavn.com/",
+    "c": "国际"
+   },
+   {
+    "n": "OpenGameArt",
+    "u": "https://opengameart.org/",
+    "c": "国际"
+   },
+   {
+    "n": "Qobuz",
+    "u": "https://play.qobuz.com/discover",
+    "c": "国际"
+   },
+   {
+    "n": "SoundCloud",
+    "u": "https://soundcloud.com/discover",
+    "c": "国际"
+   },
+   {
+    "n": "Spotify",
+    "u": "https://open.spotify.com/",
+    "c": "国际"
+   },
+   {
+    "n": "Suno",
+    "u": "https://suno.com/discover",
+    "c": "国际"
+   },
+   {
+    "n": "TIDAL",
+    "u": "https://tidal.com/",
+    "c": "国际"
+   },
+   {
+    "n": "维基共享音频",
+    "u": "https://commons.wikimedia.org/",
+    "c": "国际"
+   },
+   {
+    "n": "YouTube Music",
+    "u": "https://music.youtube.com/",
+    "c": "国际"
+   },
+   {
+    "n": "Apple Podcasts",
+    "u": "https://www.apple.com/itunes/",
+    "c": "听书"
+   },
+   {
+    "n": "荔枝 FM",
+    "u": "https://www.lizhi.fm/",
+    "c": "听书",
+    "s": "https://www.lizhi.fm/search?keyword=%s"
+   },
+   {
+    "n": "懒人听书",
+    "u": "https://www.lrts.me/",
+    "c": "听书",
+    "s": "https://www.lrts.me/search/all?keyword=%s"
+   },
+   {
+    "n": "蜻蜓 FM",
+    "u": "https://www.qtfm.cn/",
+    "c": "听书"
+   },
+   {
+    "n": "喜马拉雅",
+    "u": "https://www.ximalaya.com/",
+    "c": "听书",
+    "s": "https://www.ximalaya.com/search/%s"
+   },
+   {
+    "n": "GD 音乐台",
+    "u": "https://music.gdstudio.xyz/",
+    "c": "聚合"
+   },
+   {
+    "n": "煎饼搜",
+    "u": "https://www.jbsou.cn/",
+    "c": "聚合"
+   },
+   {
+    "n": "MP3Juice",
+    "u": "https://mp3juice.co/",
+    "c": "聚合"
+   },
+   {
+    "n": "MyFreeMP3",
+    "u": "https://www.myfreemp3.com.cn/",
+    "c": "聚合"
+   },
+   {
+    "n": "TuneHub",
+    "u": "https://tunehub.sayqz.com/docs",
+    "c": "聚合"
+   },
+   {
+    "n": "小白音乐",
+    "u": "https://music.90svip.cn/",
+    "c": "聚合"
+   },
+   {
+    "n": "布谷音乐",
+    "u": "https://buguyy.top/",
+    "c": "第三方"
+   },
+   {
+    "n": "放屁音乐",
+    "u": "https://www.fangpiw.com/",
+    "c": "第三方"
+   },
+   {
+    "n": "5Song 无损",
+    "u": "https://www.5song.xyz/index.html",
+    "c": "第三方"
+   },
+   {
+    "n": "歌曲宝",
+    "u": "https://www.gequbao.com/",
+    "c": "第三方"
+   },
+   {
+    "n": "歌曲海",
+    "u": "https://www.gequhai.com/",
+    "c": "第三方"
+   },
+   {
+    "n": "歌曲客",
+    "u": "https://www.gequke.com/",
+    "c": "第三方"
+   },
+   {
+    "n": "好听轻音乐网",
+    "u": "http://www.htqyy.com/",
+    "c": "第三方"
+   },
+   {
+    "n": "黑山音乐",
+    "u": "https://www.163cn.cc/",
+    "c": "第三方"
+   },
+   {
+    "n": "开开无损音乐",
+    "u": "https://www.kkws.cc/",
+    "c": "第三方"
+   },
+   {
+    "n": "乐多多轻音乐",
+    "u": "https://music.leedodo.com/",
+    "c": "第三方"
+   },
+   {
+    "n": "米兔音乐",
+    "u": "https://www.qqmp3.vip/",
+    "c": "第三方"
+   },
+   {
+    "n": "木瓜音乐",
+    "u": "https://www.mgmp3.top/",
+    "c": "第三方"
+   },
+   {
+    "n": "搜歌网",
+    "u": "https://www.sgogo.com/",
+    "c": "第三方"
+   },
+   {
+    "n": "爱听音乐网",
+    "u": "https://www.2t58.com/",
+    "c": "第三方"
+   },
+   {
+    "n": "下歌吧",
+    "u": "https://xiageba.liumingye.cn/",
+    "c": "第三方"
+   },
+   {
+    "n": "小蜜蜂音乐网",
+    "u": "https://www.xmfwav.com/",
+    "c": "第三方"
+   },
+   {
+    "n": "音乐岛",
+    "u": "https://1mp3.top/",
+    "c": "第三方"
+   },
+   {
+    "n": "音乐库",
+    "u": "http://yinyueku.cn/",
+    "c": "第三方"
    }
   ]
  }
