@@ -29,13 +29,13 @@
   {
    "id": "download",
    "file": "download.zip",
-   "size": 84916,
-   "sha256": "d3027eaea5d5007eb187beef86108e61a88c4f92fbbb978f354c5a93e8eafdbe",
+   "size": 90515,
+   "sha256": "1f3dff7af077db338644990639453b377ec26358450f2ba2c66861e2669b3a95",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/download.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/download.zip",
-   "cdn": "https://aka.doubaocdn.com/s/VgbreU5ycw",
+   "cdn": "https://aka.doubaocdn.com/s/4MiCGfwLwN",
    "name": "下载",
-   "version": "2.7"
+   "version": "2.8"
   },
   {
    "id": "music",
@@ -117,13 +117,13 @@
   {
    "id": "web",
    "file": "web.zip",
-   "size": 31172,
-   "sha256": "ac928ad0a771b3b2256fec40518f4ffa93a6c982c74920e7d5d7d10414d6ffd1",
+   "size": 37844,
+   "sha256": "017a65150619e86d517476db706a77b8f5cb17e399c59b0b57853ef38298e5db",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/web.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/web.zip",
-   "cdn": "https://aka.doubaocdn.com/s/YGZV9nwlhA",
+   "cdn": "https://aka.doubaocdn.com/s/c6SneLYNHy",
    "name": "在线听",
-   "version": "1.0"
+   "version": "1.1"
   },
   {
    "id": "reader",
@@ -247,5 +247,5 @@
    "version": "1.0"
   }
  ],
- "rules": "https://aka.doubaocdn.com/s/ENNKYzQA2z"
+ "rules": "https://aka.doubaocdn.com/s/V1hABFteSc"
 }
