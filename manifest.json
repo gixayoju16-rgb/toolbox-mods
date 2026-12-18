@@ -212,6 +212,17 @@
    "cdn": "https://aka.doubaocdn.com/s/dw83Ggy4mZ",
    "name": "追剧",
    "version": "1.2"
+  },
+  {
+   "id": "img",
+   "file": "img.zip",
+   "size": 23790,
+   "sha256": "9e715d1efaac91d284221ef5bed151071c7405d670a09eefe79484e12f71a639",
+   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/img.zip",
+   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/img.zip",
+   "cdn": "https://aka.doubaocdn.com/s/fe7AFGb7sS",
+   "name": "图像",
+   "version": "1.0"
   }
  ],
  "rules": "https://aka.doubaocdn.com/s/ENNKYzQA2z"
