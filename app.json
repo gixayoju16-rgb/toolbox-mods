@@ -1,0 +1,7 @@
+{
+ "versionCode": 139,
+ "versionName": "8.9.12",
+ "note": "1) 设置页新增「检查新版本」，以后基座更新会自己提示，不用等我发链接。\n2) 模型池 1.6：用量页新增「按渠道」汇总，哪把 key 在干活、成功率多少、首字多快，一眼看全。",
+ "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/app-latest/toolbox.apk",
+ "apk_sha_prefix": ""
+}
