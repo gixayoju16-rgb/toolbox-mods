@@ -13,7 +13,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/torch.zip",
    "cdn": "https://aka.doubaocdn.com/s/PeEZku8gmm",
    "name": "手电筒",
-   "version": "1.1"
+   "version": "1.1",
+   "cat": "工具"
   },
   {
    "id": "clean",
@@ -24,7 +25,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/clean.zip",
    "cdn": "https://aka.doubaocdn.com/s/FJxWNKye26",
    "name": "清理",
-   "version": "1.1"
+   "version": "1.1",
+   "cat": "系统"
   },
   {
    "id": "download",
@@ -35,7 +37,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/download.zip",
    "cdn": "https://aka.doubaocdn.com/s/VM0XCwtVfQ",
    "name": "下载",
-   "version": "3.1"
+   "version": "3.1",
+   "cat": "媒体"
   },
   {
    "id": "music",
@@ -46,7 +49,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/music.zip",
    "cdn": "https://aka.doubaocdn.com/s/RdwkQNEQNJ",
    "name": "音乐",
-   "version": "1.3"
+   "version": "1.3",
+   "cat": "媒体"
   },
   {
    "id": "net",
@@ -57,7 +61,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/net.zip",
    "cdn": "https://aka.doubaocdn.com/s/XdRw4K3JUx",
    "name": "网络体检",
-   "version": "1.3"
+   "version": "1.3",
+   "cat": "系统"
   },
   {
    "id": "user",
@@ -68,7 +73,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/user.zip",
    "cdn": "https://aka.doubaocdn.com/s/mPfzNq8vBf",
    "name": "查账号",
-   "version": "2.2"
+   "version": "2.2",
+   "cat": "工具"
   },
   {
    "id": "fmhy",
@@ -79,7 +85,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/fmhy.zip",
    "cdn": "https://aka.doubaocdn.com/s/7ZvexRgPLE",
    "name": "资源库",
-   "version": "1.2"
+   "version": "1.2",
+   "cat": "工具"
   },
   {
    "id": "radar",
@@ -90,7 +97,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/radar.zip",
    "cdn": "https://aka.doubaocdn.com/s/pq0MPfhanl",
    "name": "资源雷达",
-   "version": "1.4"
+   "version": "1.4",
+   "cat": "工具"
   },
   {
    "id": "adb",
@@ -101,7 +109,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/adb.zip",
    "cdn": "https://aka.doubaocdn.com/s/HTdfbULX0d",
    "name": "ADB工作台",
-   "version": "1.3"
+   "version": "1.3",
+   "cat": "进阶"
   },
   {
    "id": "sim",
@@ -112,7 +121,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/sim.zip",
    "cdn": "https://aka.doubaocdn.com/s/EwX6jAfue1",
    "name": "SIM国家码",
-   "version": "1.2"
+   "version": "1.2",
+   "cat": "系统"
   },
   {
    "id": "web",
@@ -123,7 +133,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/web.zip",
    "cdn": "https://aka.doubaocdn.com/s/c6SneLYNHy",
    "name": "在线听",
-   "version": "1.1"
+   "version": "1.1",
+   "cat": "媒体"
   },
   {
    "id": "reader",
@@ -134,7 +145,8 @@
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/reader.zip",
    "cdn": "https://aka.doubaocdn.com/s/9sMOdyYKU0",
    "name": "阅读",
-   "version": "1.2"
+   "version": "1.2",
+   "cat": "媒体"
   },
   {
    "id": "ghcn",
@@ -146,7 +158,8 @@
    "cdn": "https://aka.doubaocdn.com/s/OyCAd64ySG",
    "name": "GitHub中文",
    "version": "1.0",
-   "desc": "给 GitHub 网页加汉化、下载加速和界面净化"
+   "desc": "给 GitHub 网页加汉化、下载加速和界面净化",
+   "cat": "工具"
   },
   {
    "id": "turn",
@@ -158,7 +171,8 @@
    "cdn": "https://aka.doubaocdn.com/s/GxosI0yRu7",
    "name": "转存",
    "version": "1.1",
-   "desc": "把下载好的文件自动传到网盘，省一次手动上传"
+   "desc": "把下载好的文件自动传到网盘，省一次手动上传",
+   "cat": "工具"
   },
   {
    "id": "srv",
@@ -170,7 +184,8 @@
    "cdn": "https://aka.doubaocdn.com/s/APbzeVoe6M",
    "name": "服务器",
    "version": "1.1",
-   "desc": "把手机变成网站 / 文件服务器，同网段能访问"
+   "desc": "把手机变成网站 / 文件服务器，同网段能访问",
+   "cat": "进阶"
   },
   {
    "id": "mc",
@@ -182,7 +197,8 @@
    "cdn": "https://aka.doubaocdn.com/s/SJCDd3g2Vy",
    "name": "开服",
    "version": "1.1",
-   "desc": "手机上开我的世界服务器，同一个 WiFi 朋友能进"
+   "desc": "手机上开我的世界服务器，同一个 WiFi 朋友能进",
+   "cat": "进阶"
   },
   {
    "id": "rfb",
@@ -194,7 +210,8 @@
    "cdn": "https://aka.doubaocdn.com/s/Z97YpjM4cb",
    "name": "远控",
    "version": "1.0",
-   "desc": "远程桌面连电脑，走 VNC，电脑端不用装客户端"
+   "desc": "远程桌面连电脑，走 VNC，电脑端不用装客户端",
+   "cat": "进阶"
   },
   {
    "id": "llm",
@@ -206,7 +223,8 @@
    "cdn": "https://aka.doubaocdn.com/s/FoixCUBS19",
    "name": "本地模型",
    "version": "1.0",
-   "desc": "在本机跑小模型聊天，断网也能用"
+   "desc": "在本机跑小模型聊天，断网也能用",
+   "cat": "进阶"
   },
   {
    "id": "tv",
@@ -218,7 +236,8 @@
    "cdn": "https://aka.doubaocdn.com/s/dw83Ggy4mZ",
    "name": "追剧",
    "version": "1.2",
-   "desc": "追剧入口：按站点搜片，选中直接跳去播放"
+   "desc": "追剧入口：按站点搜片，选中直接跳去播放",
+   "cat": "媒体"
   },
   {
    "id": "img",
@@ -230,7 +249,8 @@
    "cdn": "https://aka.doubaocdn.com/s/fe7AFGb7sS",
    "name": "图像",
    "version": "1.0",
-   "desc": "图片压缩、裁剪、转格式、加水印，全在本地做"
+   "desc": "图片压缩、裁剪、转格式、加水印，全在本地做",
+   "cat": "工具"
   },
   {
    "id": "adskip",
@@ -242,7 +262,8 @@
    "cdn": "https://aka.doubaocdn.com/s/kWLnLFtJOu",
    "name": "广告跳过",
    "version": "1.0",
-   "desc": "自动点掉 App 开屏广告的「跳过」，不用盯着屏幕"
+   "desc": "自动点掉 App 开屏广告的「跳过」，不用盯着屏幕",
+   "cat": "系统"
   },
   {
    "id": "debloat",
@@ -254,7 +275,8 @@
    "cdn": "https://aka.doubaocdn.com/s/CYyYBpzYv6",
    "name": "预装清理",
    "version": "1.0",
-   "desc": "列出厂商预装的推广和遥测组件，能禁用或卸载"
+   "desc": "列出厂商预装的推广和遥测组件，能禁用或卸载",
+   "cat": "系统"
   },
   {
    "id": "screen",
@@ -320,6 +342,19 @@
    "version": "1.0",
    "cat": "工具",
    "desc": "SecureRandom 出密码，按熵值判断强度，点一下复制"
+  },
+  {
+   "id": "pool",
+   "file": "pool.zip",
+   "size": 68904,
+   "sha256": "72925df23d768fd1c0fee88e58f3d34c3820aa9c5ca25e6945326663866609a8",
+   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/pool.zip",
+   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/pool.zip",
+   "cdn": "https://aka.doubaocdn.com/s/nAWRl6LfGO",
+   "name": "模型池",
+   "version": "1.0",
+   "cat": "进阶",
+   "desc": "多把 key 串成一条链，对外一个 OpenAI 地址，谁挂了自动换下一把"
   }
  ],
  "rules": "https://aka.doubaocdn.com/s/V1hABFteSc"
