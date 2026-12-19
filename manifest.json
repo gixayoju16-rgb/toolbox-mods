@@ -346,15 +346,15 @@
   {
    "id": "pool",
    "file": "pool.zip",
-   "size": 144719,
-   "sha256": "9cdddfda6f32f52ac99f22bdbfbb5d8064aff9fe7508528900c98ca8325597ca",
+   "size": 153015,
+   "sha256": "09a093f33ce46b0e8fdbbb7063c65fcb8cc76056bac86d2d2941a35c3c3a955f",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/pool.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/pool.zip",
-   "cdn": "https://aka.doubaocdn.com/s/lbiw4566sA",
+   "cdn": "https://aka.doubaocdn.com/s/T8wcwS1kNJ",
    "name": "模型池",
-   "version": "1.3",
+   "version": "1.4",
    "cat": "进阶",
-   "desc": "77 家上游 + 内嵌浏览器 + 余额看板：网页登录态能塞给渠道，额度能查，订阅能记到期"
+   "desc": "77 家上游 + 内嵌浏览器 + 余额看板：额度分开算、能单查、网页登录态能塞给渠道"
   }
  ],
  "rules": "https://aka.doubaocdn.com/s/V1hABFteSc"
