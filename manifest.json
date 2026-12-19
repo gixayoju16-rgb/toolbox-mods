@@ -307,6 +307,19 @@
    "version": "1.1",
    "desc": "长度重量面积体积速度存储时间八类单位，输入即全场换算",
    "cat": "工具"
+  },
+  {
+   "id": "pass",
+   "file": "pass.zip",
+   "size": 18489,
+   "sha256": "b98ef3c094929d392ace1d4e083256ad03a6a939d4272a548afd81ea932b67e2",
+   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/pass.zip",
+   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/pass.zip",
+   "cdn": "https://aka.doubaocdn.com/s/s4neyflFP1",
+   "name": "密码生成",
+   "version": "1.0",
+   "cat": "工具",
+   "desc": "SecureRandom 出密码，按熵值判断强度，点一下复制"
   }
  ],
  "rules": "https://aka.doubaocdn.com/s/V1hABFteSc"
