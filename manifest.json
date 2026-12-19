@@ -346,15 +346,15 @@
   {
    "id": "pool",
    "file": "pool.zip",
-   "size": 95395,
-   "sha256": "af1b95ba15718b69f022b20db4e8f5cd3ea9ad8e65337c476cd1bb84028dd9bd",
+   "size": 118339,
+   "sha256": "bb28cbc9f73ae25f48c1c43990fa5f7093160a12632f027c689cabf80780b4d4",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/pool.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/pool.zip",
-   "cdn": "https://aka.doubaocdn.com/s/9milOEEvsB",
+   "cdn": "https://aka.doubaocdn.com/s/VjKU2i9Q82",
    "name": "模型池",
-   "version": "1.1",
+   "version": "1.2",
    "cat": "进阶",
-   "desc": "77 家上游、模型发现、主备/轮询粘滞、用量热力图，一个 OpenAI 地址"
+   "desc": "77 家上游 + 内嵌浏览器：网页登录态能塞给渠道，签到和 Star 解锁在这儿点"
   }
  ],
  "rules": "https://aka.doubaocdn.com/s/V1hABFteSc"
