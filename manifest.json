@@ -266,7 +266,8 @@
    "cdn": "https://aka.doubaocdn.com/s/l1WapAhj6S",
    "name": "屏幕检测",
    "version": "1.1",
-   "desc": "纯色查坏点、16 级灰阶查断层、多点触控查断触"
+   "desc": "纯色查坏点、16 级灰阶查断层、多点触控查断触",
+   "cat": "系统"
   },
   {
    "id": "sensor",
@@ -278,7 +279,8 @@
    "cdn": "https://aka.doubaocdn.com/s/UjTEMswXMo",
    "name": "传感器",
    "version": "1.1",
-   "desc": "加速度、陀螺、磁场、光线、气压实时读数，带水平仪"
+   "desc": "加速度、陀螺、磁场、光线、气压实时读数，带水平仪",
+   "cat": "系统"
   },
   {
    "id": "netlab",
@@ -290,7 +292,8 @@
    "cdn": "https://aka.doubaocdn.com/s/DDBSGrSNvv",
    "name": "网络诊断",
    "version": "1.1",
-   "desc": "DNS 解析、端口探测、HTTP 头、出口 IP、下行测速"
+   "desc": "DNS 解析、端口探测、HTTP 头、出口 IP、下行测速",
+   "cat": "系统"
   },
   {
    "id": "unit",
@@ -302,7 +305,8 @@
    "cdn": "https://aka.doubaocdn.com/s/w6WZQqGzZN",
    "name": "单位换算",
    "version": "1.1",
-   "desc": "长度重量面积体积速度存储时间八类单位，输入即全场换算"
+   "desc": "长度重量面积体积速度存储时间八类单位，输入即全场换算",
+   "cat": "工具"
   }
  ],
  "rules": "https://aka.doubaocdn.com/s/V1hABFteSc"
