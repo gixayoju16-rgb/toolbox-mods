@@ -346,15 +346,15 @@
   {
    "id": "pool",
    "file": "pool.zip",
-   "size": 168739,
-   "sha256": "d5ee294f2a4afaf2c4aba252f52feacb8e2dc76f4660c36a8d7a7ceac79bc890",
+   "size": 172155,
+   "sha256": "f8a5b20290736e92eb45f6e940a650538831027849f6072399ae0a9dbeb1b93c",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/pool.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/pool.zip",
-   "cdn": "https://aka.doubaocdn.com/s/SAC1wDj2Zs",
+   "cdn": "https://aka.doubaocdn.com/s/Mwcc7BXZ3L",
    "name": "模型池",
-   "version": "1.5",
+   "version": "1.6",
    "cat": "进阶",
-   "desc": "77 家上游 + 内嵌浏览器 + 网页读数：没接口的家从页面抓数字，额度分开算"
+   "desc": "77 家上游 + 内嵌浏览器 + 网页读数 + 按渠道用量汇总：哪把在干活一眼看"
   }
  ],
  "rules": "https://aka.doubaocdn.com/s/V1hABFteSc"
