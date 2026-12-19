@@ -346,15 +346,15 @@
   {
    "id": "pool",
    "file": "pool.zip",
-   "size": 68904,
-   "sha256": "72925df23d768fd1c0fee88e58f3d34c3820aa9c5ca25e6945326663866609a8",
+   "size": 95395,
+   "sha256": "af1b95ba15718b69f022b20db4e8f5cd3ea9ad8e65337c476cd1bb84028dd9bd",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/pool.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/pool.zip",
-   "cdn": "https://aka.doubaocdn.com/s/nAWRl6LfGO",
+   "cdn": "https://aka.doubaocdn.com/s/9milOEEvsB",
    "name": "模型池",
-   "version": "1.0",
+   "version": "1.1",
    "cat": "进阶",
-   "desc": "多把 key 串成一条链，对外一个 OpenAI 地址，谁挂了自动换下一把"
+   "desc": "77 家上游、模型发现、主备/轮询粘滞、用量热力图，一个 OpenAI 地址"
   }
  ],
  "rules": "https://aka.doubaocdn.com/s/V1hABFteSc"
