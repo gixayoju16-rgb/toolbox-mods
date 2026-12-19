@@ -255,6 +255,54 @@
    "name": "预装清理",
    "version": "1.0",
    "desc": "列出厂商预装的推广和遥测组件，能禁用或卸载"
+  },
+  {
+   "id": "screen",
+   "file": "screen.zip",
+   "size": 25071,
+   "sha256": "085f68ce7f276ab1eda57d115a72c52194b30dc854114caa9536a6dda899fe52",
+   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/screen.zip",
+   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/screen.zip",
+   "cdn": "https://aka.doubaocdn.com/s/U2GNG4sYIE",
+   "name": "屏幕检测",
+   "version": "1.0",
+   "desc": "纯色查坏点、16 级灰阶查断层、多点触控查断触"
+  },
+  {
+   "id": "sensor",
+   "file": "sensor.zip",
+   "size": 21885,
+   "sha256": "4d7e95538f0b09eedfe7a52e17e186b8717777cd132c4618b6367f19b7713ed0",
+   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/sensor.zip",
+   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/sensor.zip",
+   "cdn": "https://aka.doubaocdn.com/s/s8PosHPKlN",
+   "name": "传感器",
+   "version": "1.0",
+   "desc": "加速度、陀螺、磁场、光线、气压实时读数，带水平仪"
+  },
+  {
+   "id": "netlab",
+   "file": "netlab.zip",
+   "size": 26868,
+   "sha256": "290cc89c225c452a7c04893d4734a1e2fcc1c242e4b59978573240bbde775e8d",
+   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/netlab.zip",
+   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/netlab.zip",
+   "cdn": "https://aka.doubaocdn.com/s/q1DZMoKtCs",
+   "name": "网络诊断",
+   "version": "1.0",
+   "desc": "DNS 解析、端口探测、HTTP 头、出口 IP、下行测速"
+  },
+  {
+   "id": "unit",
+   "file": "unit.zip",
+   "size": 15470,
+   "sha256": "73a1ce3abdb11e0c2ca174817f6230a7e4cdc4f34565640bf41ee903a094ff6a",
+   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/unit.zip",
+   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/unit.zip",
+   "cdn": "https://aka.doubaocdn.com/s/qOC2Uws4d9",
+   "name": "单位换算",
+   "version": "1.0",
+   "desc": "长度重量面积体积速度存储时间八类单位，输入即全场换算"
   }
  ],
  "rules": "https://aka.doubaocdn.com/s/V1hABFteSc"
