@@ -1,7 +1,7 @@
 {
- "versionCode": 140,
- "versionName": "8.9.13",
- "note": "1) 音乐模块 1.4：支持 <mm:ss.xx> 逐字歌词按字高亮，频谱柱上升快回落慢。\n2) 内置音乐模块与清单同步到 1.4，修复构建环境。",
+ "versionCode": 141,
+ "versionName": "8.9.14",
+ "note": "1) 首页界面重做：头部信息合为一行、模块区与筛选胶囊精简、分区头不再是一条黑条。\n2) 模块卡片改为深色实底、去掉水印，状态与更新按钮挪到底部右侧，更容易看清。",
  "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/app-latest/toolbox.apk",
  "apk_sha_prefix": ""
 }
