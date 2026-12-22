@@ -1,7 +1,7 @@
 {
  "versionCode": 141,
  "versionName": "8.9.14",
- "note": "1) 首页界面重做：头部信息合为一行、模块区与筛选胶囊精简、分区头不再是一条黑条。\n2) 模块卡片改为深色实底、去掉水印，状态与更新按钮挪到底部右侧，更容易看清。",
+ "note": "1) 首页界面重做：头部、模块区、筛选与卡片重排，液态玻璃 / 省电 / 原版三档都保留。\n2) 滑动时玻璃自动降级，去掉重背景层与卡片入场延迟，更跟手。\n3) 修复旧清单导致已装新版模块被提示「降级更新」。",
  "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/app-latest/toolbox.apk",
  "apk_sha_prefix": ""
 }
