@@ -1,7 +1,7 @@
 {
- "versionCode": 142,
- "versionName": "8.9.15",
- "note": "1) 液态玻璃恢复可见：背景点阵更清楚、玻璃折射更强、卡片改成透明到暗角的渐变遮罩，不再糊成一片灰。\n2) 原版改柔和靛蓝彩色卡片，不再是纯黑块。\n3) 长按模块弹出的操作面板不再让整屏变暗，卡片也不会突然缩小。\n4) 头部对齐、最近打开去掉多余数字、底部留白避免遮住最后一行。",
+ "versionCode": 143,
+ "versionName": "8.9.16",
+ "note": "1) 长按/触摸不再触发玻璃降级变暗，液态玻璃始终按模糊+折射渲染。\n2) 背景漂移降到 20fps，减少玻璃重算，滚动和静止更省。\n3) 卡片操作按钮加大，模块页不再因滚动整页重组。\n4) 长按面板加拖拽提示条，按压反馈更柔和。",
  "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/app-latest/toolbox.apk",
  "apk_sha_prefix": ""
 }
