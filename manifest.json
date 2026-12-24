@@ -360,8 +360,8 @@
   {
    "id": "resdown",
    "file": "resdown.zip",
-   "size": 84865,
-   "sha256": "bcb3542cf75d73c31e43cce4986827dc7b8513ff90273194467e174298cfc16b",
+   "size": 84894,
+   "sha256": "08983659be49e39c4a3b4ca1fd423e9811940035274a67c7304b174f7f1a8140",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/resdown.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/resdown.zip",
    "name": "素材下载",
@@ -372,8 +372,8 @@
   {
    "id": "sph",
    "file": "sph.zip",
-   "size": 92559,
-   "sha256": "1791f48f2576ad9450dd9149cdb021e289e5046c59e14f7072254e730e29d2cd",
+   "size": 92578,
+   "sha256": "a41cfbd8a88f7ff930955b7c18ad6126d2f8f27e0259be52a131b4603d6f2963",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/sph.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/sph.zip",
    "name": "视频号下载",
