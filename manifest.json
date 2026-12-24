@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "tag": "mods-1.0",
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "repo": "gixayoju16-rgb/toolbox-mods",
  "mods": [
   {
@@ -79,14 +79,15 @@
   {
    "id": "fmhy",
    "file": "fmhy.zip",
-   "size": 60208,
-   "sha256": "be8984a5581cac1a48116a17c7f88f4d9fd38a121b1595e1fb34edc1408b19ca",
+   "size": 607217,
+   "sha256": "57739599a190ee2f751a64926acf3dbff5b024f12cc1f9786e4a59ae3d14da1c",
    "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/fmhy.zip",
    "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/fmhy.zip",
-   "cdn": "https://aka.doubaocdn.com/s/7ZvexRgPLE",
+   "cdn": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/fmhy.zip",
    "name": "资源库",
-   "version": "1.2",
-   "cat": "工具"
+   "version": "1.3",
+   "cat": "工具",
+   "desc": "FMHY 完整索引：212 个分类 / 15900+ 条，支持搜索、收藏与外链"
   },
   {
    "id": "radar",
@@ -355,6 +356,30 @@
    "version": "1.6",
    "cat": "进阶",
    "desc": "77 家上游 + 内嵌浏览器 + 网页读数 + 按渠道用量汇总：哪把在干活一眼看"
+  },
+  {
+   "id": "resdown",
+   "file": "resdown.zip",
+   "size": 84865,
+   "sha256": "bcb3542cf75d73c31e43cce4986827dc7b8513ff90273194467e174298cfc16b",
+   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/resdown.zip",
+   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/resdown.zip",
+   "name": "素材下载",
+   "version": "1.0",
+   "cat": "媒体",
+   "desc": "本地 MITM 代理 + 自建 CA：HTTP/HTTPS 资源嗅探；视频/音频/图片/m3u8/直播下载，多线程分段、m3u8 合并、视频号解密"
+  },
+  {
+   "id": "sph",
+   "file": "sph.zip",
+   "size": 92559,
+   "sha256": "1791f48f2576ad9450dd9149cdb021e289e5046c59e14f7072254e730e29d2cd",
+   "url": "https://github.com/gixayoju16-rgb/toolbox-mods/releases/download/mods-1.0/sph.zip",
+   "mirror": "https://cdn.jsdelivr.net/gh/gixayoju16-rgb/toolbox-mods@main/mods/sph.zip",
+   "name": "视频号下载",
+   "version": "1.0",
+   "cat": "媒体",
+   "desc": "视频号分享链接解析、代理注入嗅探、多清晰度下载，XOR / ISAAC64 视频号解密"
   }
  ],
  "rules": "https://aka.doubaocdn.com/s/V1hABFteSc"
